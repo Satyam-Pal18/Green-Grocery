@@ -1,0 +1,81 @@
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.swiper-button-prev,
+& ~ .swiper-button-prev,
+&.swiper-rtl .swiper-button-next,
+&.swiper-rtl ~ .swiper-button-next {
+  left: var(--swiper-navigation-sides-offset, 4px) !important;
+  right: auto;
+  height: 35px !important;
+  width: 35px !important;
+  color: black !important;
+   background-color: rgba(97, 118, 116, 0.418)!important;
+  color: black !important;
+  padding: 8px !important;
+  border-radius: 50% !important;
+}
+
+.swiper-button-next,
+& ~ .swiper-button-next,
+&.swiper-rtl .swiper-button-prev,
+&.swiper-rtl ~ .swiper-button-prev {
+  right: var(--swiper-navigation-sides-offset, 4px);
+  left: auto;
+  height: 35px !important;
+  width: 35px !important;
+  background-color: hsla(180, 3%, 50%, 0.753)!important;
+  color: black !important;
+  padding: 8px !important;
+  border-radius: 50% !important;
+}
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+  background: #6b5bca !important; 
+  color: white !important;
+}
+
+/* oder-tracking swiper btn */
+.swiper-pagination-fraction, .swiper-pagination-custom, .swiper-horizontal > .swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal {
+    bottom: var(--swiper-pagination-bottom, 55px)!important;
+    top: var(--swiper-pagination-top, auto);
+    right: 245px !important;
+    right: 250px !important;
+    width: 15% !important;
+    
+}
+
+.swiper-pagination-bullet {
+    width: var(--swiper-pagination-bullet-width, var(--swiper-pagination-bullet-size, 7px))!important;
+    height: var(--swiper-pagination-bullet-height, var(--swiper-pagination-bullet-size, 7px))!important;
+    border:2px solid #000 !important;
+    border-radius:2px solid #000 !important ;
+    background: var(--swiper-pagination-bullet-inactive-color, #000)!important;
+}
